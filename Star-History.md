@@ -1,6 +1,6 @@
 # Star History
 
-_Last updated: 2026-11-26 07:51:35 UTC+8_  
+_Last updated: 2026-12-02 21:21:08 UTC+8_  
 _Total stars: 447_
 
 ## Star Growth Chart
@@ -8,9 +8,9 @@ _Total stars: 447_
 ```mermaid
 xychart-beta
     title "NEVSTOP-LAB Star Growth"
-    x-axis ["2016-06", "2019-04", "2020-12", "2022-05", "2023-08", "2024-08", "2025-07", "2026-05", "2026-11"]
+    x-axis ["2016-06", "2019-04", "2020-12", "2022-05", "2023-08", "2024-08", "2025-07", "2026-05", "2026-12"]
     y-axis "Cumulative Stars" 0 --> 450
-    line [1, 13, 28, 43, 65, 97, 164, 248, 373]
+    line [1, 13, 28, 43, 65, 97, 163, 247, 371]
 ```
 
 ## Top 10 Most Starred Repositories
@@ -47,6 +47,7 @@ xychart-beta
 
 | Time (UTC+8) | Repository | User | Action |
 |:-----------|:-----------|:-----|:------:|
+| 2026-12-02 21:20:08+08:00 | [`NEVSTOP-LoginWindow`](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow) | [Router0824](https://github.com/Router0824) | ❌ delete |
 | 2026-11-26 07:51:01+08:00 | [`dsh-approval-mode`](https://github.com/NEVSTOP-LAB/dsh-approval-mode) | [yinghuo302](https://github.com/yinghuo302) | ❌ delete |
 | 2026-11-24 11:52:43+08:00 | [`dsh-net-opt`](https://github.com/NEVSTOP-LAB/dsh-net-opt) | [w605672534](https://github.com/w605672534) | ⭐ add |
 | 2026-11-13 10:33:12+08:00 | [`dsh-approval-mode`](https://github.com/NEVSTOP-LAB/dsh-approval-mode) | [alice112358133aa0](https://github.com/alice112358133aa0) | ⭐ add |
@@ -315,7 +316,6 @@ xychart-beta
 | 2025-06-09 09:08:36+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [wwwymq](https://github.com/wwwymq) | ⭐ add |
 | 2025-06-04 06:49:42+08:00 | [`LabVIEW-QuickDrops-Manager`](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) | [lypaser](https://github.com/lypaser) | ⭐ add |
 | 2025-05-29 16:07:56+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [2279790684](https://github.com/2279790684) | ⭐ add |
-| 2025-05-29 13:46:49+08:00 | [`NEVSTOP-LoginWindow`](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow) | [Router0824](https://github.com/Router0824) | ⭐ add |
 | 2025-05-26 00:18:51+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [willemLam](https://github.com/willemLam) | ⭐ add |
 | 2025-05-17 00:07:39+08:00 | [`CSM-TCP-Router-App`](https://github.com/NEVSTOP-LAB/CSM-TCP-Router-App) | [DK-666-6](https://github.com/DK-666-6) | ⭐ add |
 | 2025-05-17 00:06:05+08:00 | [`csm-keynotes-collection`](https://github.com/NEVSTOP-LAB/csm-keynotes-collection) | [DK-666-6](https://github.com/DK-666-6) | ⭐ add |
