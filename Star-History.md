@@ -1,7 +1,7 @@
 # Star History
 
-_Last updated: 2026-12-02 21:21:08 UTC+8_  
-_Total stars: 447_
+_Last updated: 2026-12-07 06:30:56 UTC+8_  
+_Total stars: 450_
 
 ## Star Growth Chart
 
@@ -10,7 +10,7 @@ xychart-beta
     title "NEVSTOP-LAB Star Growth"
     x-axis ["2016-06", "2019-04", "2020-12", "2022-05", "2023-08", "2024-08", "2025-07", "2026-05", "2026-12"]
     y-axis "Cumulative Stars" 0 --> 450
-    line [1, 13, 28, 43, 65, 97, 163, 247, 371]
+    line [1, 13, 28, 43, 65, 97, 163, 247, 374]
 ```
 
 ## Top 10 Most Starred Repositories
@@ -20,9 +20,9 @@ xychart-beta
 | 1 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | 75 |
 | 2 | [`LabVIEW-UI-XCtl`](https://github.com/NEVSTOP-LAB/LabVIEW-UI-XCtl) | 41 |
 | 3 | [`CSMScript-Lite`](https://github.com/NEVSTOP-LAB/CSMScript-Lite) | 33 |
-| 4 | [`CSM-MassData-Parameter-Support`](https://github.com/NEVSTOP-LAB/CSM-MassData-Parameter-Support) | 22 |
-| 5 | [`CSM-INI-Static-Variable-Support`](https://github.com/NEVSTOP-LAB/CSM-INI-Static-Variable-Support) | 21 |
-| 6 | [`CSM-API-String-Arguments-Support`](https://github.com/NEVSTOP-LAB/CSM-API-String-Arguments-Support) | 19 |
+| 4 | [`CSM-MassData-Parameter-Support`](https://github.com/NEVSTOP-LAB/CSM-MassData-Parameter-Support) | 23 |
+| 5 | [`CSM-INI-Static-Variable-Support`](https://github.com/NEVSTOP-LAB/CSM-INI-Static-Variable-Support) | 22 |
+| 6 | [`CSM-API-String-Arguments-Support`](https://github.com/NEVSTOP-LAB/CSM-API-String-Arguments-Support) | 20 |
 | 7 | [`LabVIEW-GlobalStop-Library`](https://github.com/NEVSTOP-LAB/LabVIEW-GlobalStop-Library) | 16 |
 | 8 | [`CSM-Continuous-Meausrement-and-Logging`](https://github.com/NEVSTOP-LAB/CSM-Continuous-Meausrement-and-Logging) | 15 |
 | 9 | [`LabVIEW-QuickDrops-Manager`](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) | 13 |
@@ -40,13 +40,16 @@ xychart-beta
 | 6 | [ChouPeng11](https://github.com/ChouPeng11) | 13 |
 | 7 | [hanzihua123](https://github.com/hanzihua123) | 13 |
 | 8 | [shennnw](https://github.com/shennnw) | 9 |
-| 9 | [chenwm](https://github.com/chenwm) | 8 |
-| 10 | [junyang0412](https://github.com/junyang0412) | 8 |
+| 9 | [FatUltraman](https://github.com/FatUltraman) | 8 |
+| 10 | [chenwm](https://github.com/chenwm) | 8 |
 
 ## Star Log
 
 | Time (UTC+8) | Repository | User | Action |
 |:-----------|:-----------|:-----|:------:|
+| 2026-12-06 13:06:36+08:00 | [`CSM-INI-Static-Variable-Support`](https://github.com/NEVSTOP-LAB/CSM-INI-Static-Variable-Support) | [FatUltraman](https://github.com/FatUltraman) | ⭐ add |
+| 2026-12-06 13:06:26+08:00 | [`CSM-MassData-Parameter-Support`](https://github.com/NEVSTOP-LAB/CSM-MassData-Parameter-Support) | [FatUltraman](https://github.com/FatUltraman) | ⭐ add |
+| 2026-12-06 13:06:14+08:00 | [`CSM-API-String-Arguments-Support`](https://github.com/NEVSTOP-LAB/CSM-API-String-Arguments-Support) | [FatUltraman](https://github.com/FatUltraman) | ⭐ add |
 | 2026-12-02 21:20:08+08:00 | [`NEVSTOP-LoginWindow`](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow) | [Router0824](https://github.com/Router0824) | ❌ delete |
 | 2026-11-26 07:51:01+08:00 | [`dsh-approval-mode`](https://github.com/NEVSTOP-LAB/dsh-approval-mode) | [yinghuo302](https://github.com/yinghuo302) | ❌ delete |
 | 2026-11-24 11:52:43+08:00 | [`dsh-net-opt`](https://github.com/NEVSTOP-LAB/dsh-net-opt) | [w605672534](https://github.com/w605672534) | ⭐ add |
