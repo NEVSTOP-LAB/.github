@@ -1,6 +1,6 @@
 # Star History
 
-_Last updated: 2026-12-10 10:33:32 UTC+8_  
+_Last updated: 2026-12-12 15:55:34 UTC+8_  
 _Total stars: 454_
 
 ## Star Growth Chart
@@ -10,7 +10,7 @@ xychart-beta
     title "NEVSTOP-LAB Star Growth"
     x-axis ["2016-06", "2019-04", "2020-12", "2022-05", "2023-08", "2024-08", "2025-07", "2026-05", "2026-12"]
     y-axis "Cumulative Stars" 0 --> 460
-    line [1, 13, 28, 43, 65, 97, 163, 247, 378]
+    line [1, 13, 28, 43, 65, 97, 163, 247, 376]
 ```
 
 ## Top 10 Most Starred Repositories
@@ -47,6 +47,8 @@ xychart-beta
 
 | Time (UTC+8) | Repository | User | Action |
 |:-----------|:-----------|:-----|:------:|
+| 2026-12-12 15:55:02+08:00 | [`LabVIEW-UI-XCtl`](https://github.com/NEVSTOP-LAB/LabVIEW-UI-XCtl) | [cht-ink](https://github.com/cht-ink) | ❌ delete |
+| 2026-12-12 15:55:02+08:00 | [`LabVIEW-QuickDrops-Manager`](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) | [cht-ink](https://github.com/cht-ink) | ❌ delete |
 | 2026-12-10 08:50:50+08:00 | [`LabVIEW-QuickDrops-Manager`](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) | [liguifei](https://github.com/liguifei) | ⭐ add |
 | 2026-12-10 08:50:39+08:00 | [`CSMScript-Lite`](https://github.com/NEVSTOP-LAB/CSMScript-Lite) | [liguifei](https://github.com/liguifei) | ⭐ add |
 | 2026-12-10 08:50:28+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [liguifei](https://github.com/liguifei) | ⭐ add |
@@ -128,7 +130,7 @@ xychart-beta
 | 2026-08-21 16:33:43+08:00 | [`CSMScript-Lite`](https://github.com/NEVSTOP-LAB/CSMScript-Lite) | [ChouPeng11](https://github.com/ChouPeng11) | ⭐ add |
 | 2026-08-21 16:33:33+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [ChouPeng11](https://github.com/ChouPeng11) | ⭐ add |
 | 2026-08-21 10:23:18+08:00 | [`NEVSTOP-LoginWindow`](https://github.com/NEVSTOP-LAB/NEVSTOP-LoginWindow) | [ChouPeng11](https://github.com/ChouPeng11) | ⭐ add |
-| 2026-08-20 22:55:06+08:00 | [`LabVIEW-QuickDrops-Manager`](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) | [cht-ink](https://github.com/cht-ink) | ⭐ add |
+| 2026-08-20 22:55:06+08:00 | [`LabVIEW-QuickDrops-Manager`](https://github.com/NEVSTOP-LAB/LabVIEW-QuickDrops-Manager) | [Novral](https://github.com/Novral) | ⭐ add |
 | 2026-08-19 13:29:00+08:00 | [`CSM-API-String-Arguments-Support`](https://github.com/NEVSTOP-LAB/CSM-API-String-Arguments-Support) | [AnobodyNewbie](https://github.com/AnobodyNewbie) | ⭐ add |
 | 2026-08-19 13:25:54+08:00 | [`CSM-INI-Static-Variable-Support`](https://github.com/NEVSTOP-LAB/CSM-INI-Static-Variable-Support) | [AnobodyNewbie](https://github.com/AnobodyNewbie) | ⭐ add |
 | 2026-08-19 13:25:38+08:00 | [`CSM-MassData-Parameter-Support`](https://github.com/NEVSTOP-LAB/CSM-MassData-Parameter-Support) | [AnobodyNewbie](https://github.com/AnobodyNewbie) | ⭐ add |
@@ -286,7 +288,7 @@ xychart-beta
 | 2025-09-15 21:24:53+08:00 | [`NEVSTOP-Programming-Palette`](https://github.com/NEVSTOP-LAB/NEVSTOP-Programming-Palette) | [lypaser](https://github.com/lypaser) | ⭐ add |
 | 2025-09-09 18:00:20+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [yangkkokk](https://github.com/yangkkokk) | ⭐ add |
 | 2025-09-05 21:21:27+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [lyoyl666](https://github.com/lyoyl666) | ⭐ add |
-| 2025-09-05 09:06:35+08:00 | [`LabVIEW-UI-XCtl`](https://github.com/NEVSTOP-LAB/LabVIEW-UI-XCtl) | [cht-ink](https://github.com/cht-ink) | ⭐ add |
+| 2025-09-05 09:06:35+08:00 | [`LabVIEW-UI-XCtl`](https://github.com/NEVSTOP-LAB/LabVIEW-UI-XCtl) | [Novral](https://github.com/Novral) | ⭐ add |
 | 2025-09-03 14:17:37+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [zhangfgwis](https://github.com/zhangfgwis) | ⭐ add |
 | 2025-09-02 17:40:27+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [chenwm](https://github.com/chenwm) | ⭐ add |
 | 2025-09-01 23:10:36+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [imeteorite](https://github.com/imeteorite) | ⭐ add |
