@@ -1,7 +1,7 @@
 # Star History
 
-_Last updated: 2026-12-26 04:58:47 UTC+8_  
-_Total stars: 457_
+_Last updated: 2026-12-27 03:47:53 UTC+8_  
+_Total stars: 460_
 
 ## Star Growth Chart
 
@@ -10,7 +10,7 @@ xychart-beta
     title "NEVSTOP-LAB Star Growth"
     x-axis ["2016-06", "2019-04", "2020-12", "2022-05", "2023-08", "2024-08", "2025-07", "2026-05", "2026-12"]
     y-axis "Cumulative Stars" 0 --> 460
-    line [1, 13, 28, 43, 65, 97, 163, 247, 378]
+    line [1, 13, 28, 43, 65, 97, 163, 247, 381]
 ```
 
 ## Top 10 Most Starred Repositories
@@ -19,9 +19,9 @@ xychart-beta
 |:----:|:-----------|------:|
 | 1 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | 77 |
 | 2 | [`LabVIEW-UI-XCtl`](https://github.com/NEVSTOP-LAB/LabVIEW-UI-XCtl) | 41 |
-| 3 | [`CSMScript-Lite`](https://github.com/NEVSTOP-LAB/CSMScript-Lite) | 34 |
+| 3 | [`CSMScript-Lite`](https://github.com/NEVSTOP-LAB/CSMScript-Lite) | 35 |
 | 4 | [`CSM-MassData-Parameter-Support`](https://github.com/NEVSTOP-LAB/CSM-MassData-Parameter-Support) | 23 |
-| 5 | [`CSM-INI-Static-Variable-Support`](https://github.com/NEVSTOP-LAB/CSM-INI-Static-Variable-Support) | 22 |
+| 5 | [`CSM-INI-Static-Variable-Support`](https://github.com/NEVSTOP-LAB/CSM-INI-Static-Variable-Support) | 23 |
 | 6 | [`CSM-API-String-Arguments-Support`](https://github.com/NEVSTOP-LAB/CSM-API-String-Arguments-Support) | 20 |
 | 7 | [`LabVIEW-GlobalStop-Library`](https://github.com/NEVSTOP-LAB/LabVIEW-GlobalStop-Library) | 16 |
 | 8 | [`CSM-Continuous-Meausrement-and-Logging`](https://github.com/NEVSTOP-LAB/CSM-Continuous-Meausrement-and-Logging) | 15 |
@@ -32,7 +32,7 @@ xychart-beta
 
 | Rank | User | Stars Given |
 |:----:|:-----|------------:|
-| 1 | [datadataup](https://github.com/datadataup) | 20 |
+| 1 | [datadataup](https://github.com/datadataup) | 21 |
 | 2 | [ghwang-Harries](https://github.com/ghwang-Harries) | 17 |
 | 3 | [DK-666-6](https://github.com/DK-666-6) | 14 |
 | 4 | [wyxfhb](https://github.com/wyxfhb) | 13 |
@@ -47,6 +47,9 @@ xychart-beta
 
 | Time (UTC+8) | Repository | User | Action |
 |:-----------|:-----------|:-----|:------:|
+| 2026-12-26 11:16:23+08:00 | [`dsh-nevstop-lab-flavor`](https://github.com/NEVSTOP-LAB/dsh-nevstop-lab-flavor) | [datadataup](https://github.com/datadataup) | ⭐ add |
+| 2026-12-26 09:45:03+08:00 | [`CSMScript-Lite`](https://github.com/NEVSTOP-LAB/CSMScript-Lite) | [stevenccc62](https://github.com/stevenccc62) | ⭐ add |
+| 2026-12-26 09:44:59+08:00 | [`CSM-INI-Static-Variable-Support`](https://github.com/NEVSTOP-LAB/CSM-INI-Static-Variable-Support) | [stevenccc62](https://github.com/stevenccc62) | ⭐ add |
 | 2026-12-16 16:45:54+08:00 | [`labview-mcp`](https://github.com/NEVSTOP-LAB/labview-mcp) | [CASTZZY](https://github.com/CASTZZY) | ⭐ add |
 | 2026-12-13 17:00:15+08:00 | [`Communicable-State-Machine`](https://github.com/NEVSTOP-LAB/Communicable-State-Machine) | [stevenccc62](https://github.com/stevenccc62) | ⭐ add |
 | 2026-12-12 15:55:02+08:00 | [`LabVIEW-UI-XCtl`](https://github.com/NEVSTOP-LAB/LabVIEW-UI-XCtl) | [cht-ink](https://github.com/cht-ink) | ❌ delete |

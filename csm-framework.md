@@ -36,7 +36,7 @@ DeepSeek Harness(DSH) 是本组织维护的插件化开发运行时：编辑、�
     title "Communicable State Machine(CSM) Framework VIPM Download (2026.12)"
     x-axis ["Core", "API String", "MassData", "INI-Variable", "DAQ-Example", "TCP-Example"]
     y-axis "Download" 0 --> 11000
-    bar   [9025, 6879, 6027, 6484, 5610, 3761]
+    bar   [9035, 6879, 6030, 6485, 5614, 3761]
 ```
 
 <details>
@@ -44,7 +44,7 @@ DeepSeek Harness(DSH) 是本组织维护的插件化开发运行时：编辑、�
 
 | 月份 | Core | API String | MassData | INI-Variable | DAQ-Example | TCP-Example | 合计 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026.12 | 9025 | 6879 | 6027 | 6484 | 5610 | 3761 | 37786 |
+| 2026.12 | 9035 | 6879 | 6030 | 6485 | 5614 | 3761 | 37804 |
 | 2026.11 | 8783 | 6690 | 5870 | 6308 | 5458 | 3665 | 36774 |
 | 2026.10 | 8442 | 6436 | 5667 | 6074 | 5239 | 3524 | 35382 |
 | 2026.09 | 8080 | 6134 | 5449 | 5787 | 4979 | 3377 | 33806 |
@@ -90,7 +90,7 @@ _每日由github action自动更新_
 <!-- CSM_MODSETS_START -->
 <pre>
 <a href="https://github.com/NEVSTOP-LAB">NEVSTOP-LAB</a> (9)
-  <a href="https://github.com/NEVSTOP-LAB/CSMScript-Lite">CSMScript-Lite</a> ⭐34 CSMScript Lite版本，一款轻量级脚本执行引擎，用于执行灵活的 CSM 测试脚本
+  <a href="https://github.com/NEVSTOP-LAB/CSMScript-Lite">CSMScript-Lite</a> ⭐35 CSMScript Lite版本，一款轻量级脚本执行引擎，用于执行灵活的 CSM 测试脚本
   <a href="https://github.com/NEVSTOP-LAB/CSM-TCP-Router-App">CSM-TCP-Router-App</a> ⭐11 Application Example to show how to setup a TCP Server and Client using CSM and JKI TCP Server.
   <a href="https://github.com/NEVSTOP-LAB/CSM-Modsets-WaveformDisplay">CSM-Modsets-WaveformDisplay</a> ⭐10 CSM 模块: 显示 Waveform
   <a href="https://github.com/NEVSTOP-LAB/CSM-ModSets-SplashWindow">CSM-ModSets-SplashWindow</a> ⭐8 CSM Module: Splash Window
