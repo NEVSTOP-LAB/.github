@@ -36,7 +36,7 @@ DeepSeek Harness(DSH) 是本组织维护的插件化开发运行时：编辑、�
     title "Communicable State Machine(CSM) Framework VIPM Download (2027.01)"
     x-axis ["Core", "API String", "MassData", "INI-Variable", "DAQ-Example", "TCP-Example"]
     y-axis "Download" 0 --> 11000
-    bar   [9065, 6908, 6051, 6507, 5637, 3778]
+    bar   [9078, 6915, 6057, 6513, 5640, 3780]
 ```
 
 <details>
@@ -44,7 +44,7 @@ DeepSeek Harness(DSH) 是本组织维护的插件化开发运行时：编辑、�
 
 | 月份 | Core | API String | MassData | INI-Variable | DAQ-Example | TCP-Example | 合计 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2027.01 | 9065 | 6908 | 6051 | 6507 | 5637 | 3778 | 37946 |
+| 2027.01 | 9078 | 6915 | 6057 | 6513 | 5640 | 3780 | 37983 |
 | 2026.12 | 9065 | 6901 | 6044 | 6507 | 5629 | 3778 | 37924 |
 | 2026.11 | 8783 | 6690 | 5870 | 6308 | 5458 | 3665 | 36774 |
 | 2026.10 | 8442 | 6436 | 5667 | 6074 | 5239 | 3524 | 35382 |
